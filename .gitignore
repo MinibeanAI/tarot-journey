@@ -18,6 +18,11 @@ logs/
 .DS_Store
 Thumbs.db
 
+# 小红书小工具：官方 skill 与本地构建产物
+.skill/
+xhs-minitool/dist/
+xhs-minitool/*.zip
+
 # 素材原稿 / 截图 / 本地工具
 public/assets/raw/
 screens/
